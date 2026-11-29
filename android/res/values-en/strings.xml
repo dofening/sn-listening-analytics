@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">S-N Listening Analytics</string>
+    <string name="file_picker_unavailable">Enable your system file picker, then try importing again.</string>
+</resources>

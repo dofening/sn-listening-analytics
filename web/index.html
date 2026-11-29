@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="color-scheme" content="light">
+  <title>S-N听歌数据分析</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="insights.css">
+  <link rel="stylesheet" href="period-lab.css">
+  <link rel="stylesheet" href="journeys.css">
+  <link rel="stylesheet" href="archive.css">
+  <script defer src="locale.js"></script>
+  <script defer src="vendor/pako_inflate.min.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="genres.js"></script>
+  <script defer src="archive-data.js"></script>
+  <script defer src="archive.js"></script>
+  <script defer src="period-lab.js"></script>
+  <script defer src="journeys.js"></script>
+  <script defer src="insights.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-ui-text="跳到报告">跳到报告</a>
+  <aside class="sidebar">
+    <div class="identity" aria-label="S-N听歌数据分析" data-ui-aria="S-N听歌数据分析"><img src="icon.png" alt="" width="40" height="40"><span><strong>S-N</strong><small data-ui-text="听歌数据分析">听歌数据分析</small></span></div>
+    <nav class="desktop-nav" aria-label="报告导航" data-ui-aria="报告导航"></nav>
+    <div class="sidebar-foot"><span data-icon="shield"></span><div><strong data-ui-text="本地聆听档案">本地聆听档案</strong><small data-ui-text="数据仅在设备内分析">数据仅在设备内分析</small></div></div>
+  </aside>
+  <div class="shell">
+    <header class="topbar">
+      <div class="crumb"><span class="desktop-crumb"><span data-ui-text="S-N听歌数据分析">S-N听歌数据分析</span><span class="crumb-sep">/</span></span><span class="mobile-brand"><img src="icon.png" alt="" width="23" height="23"><span data-ui-text="S-N听歌数据分析">S-N听歌数据分析</span></span><strong id="crumbName">聆听总览</strong></div>
+      <div class="tools"><button class="language-btn" id="languageButton" type="button" aria-label="Switch to English">EN</button><button class="range-btn" id="rangeOpen" type="button" aria-label="选择时间范围" title="选择时间范围" data-ui-title="选择时间范围"><span data-icon="calendar"></span><span id="rangeLabel">全部时间</span><span data-icon="chevron"></span></button><button class="import-btn" id="importOpen" type="button" data-ui-aria="导入数据"><span data-icon="upload"></span><span data-ui-text="导入数据">导入数据</span></button></div>
+    </header>
+    <main id="main" tabindex="-1"><div class="opening"><span class="loader"></span>正在整理聆听档案…</div></main>
+  </div>
+  <nav class="mobile-nav" aria-label="底部报告导航" data-ui-aria="底部报告导航"></nav>
+  <div id="overlay" class="overlay" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" tabindex="-1">
+      <button class="icon-btn close-modal" type="button" aria-label="关闭" data-act="close" data-ui-aria="关闭"><span data-icon="close"></span></button>
+      <div id="dialogContent"></div>
+    </section>
+  </div>
+  <input type="file" id="fileInput" multiple accept=".zip,.json,.csv,application/zip,application/json,text/csv" aria-label="选择 Spotify 文件" data-ui-aria="选择 Spotify 文件" hidden>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <noscript>请启用 JavaScript 以使用本地聆听分析。</noscript>
+</body>
+</html>

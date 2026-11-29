@@ -1,0 +1,344 @@
+# 公开通用样本。每行是英文维基百科条目名，可在 | 后列常见艺名。按地区与音乐门类选样。
+Jay Chou|周杰伦|周杰倫
+Jolin Tsai|蔡依林
+JJ Lin|林俊杰|林俊傑
+Stefanie Sun|孙燕姿|孫燕姿
+G.E.M.|邓紫棋|鄧紫棋|G.E.M.邓紫棋|G.E.M.鄧紫棋
+Eason Chan|陈奕迅|陳奕迅
+Faye Wong|王菲
+Jacky Cheung|张学友|張學友
+Leslie Cheung|张国荣|張國榮
+Teresa Teng|邓丽君|鄧麗君
+Sandy Lam|林忆莲|林憶蓮
+Anita Mui|梅艳芳|梅艷芳
+Sally Yeh|叶倩文|葉蒨文
+Priscilla Chan (singer)|陈慧娴|陳慧嫻
+Hacken Lee|李克勤
+Sam Hui|许冠杰|許冠傑
+Andy Lau|刘德华|劉德華
+Leon Lai|黎明
+Aaron Kwok|郭富城
+Alan Tam|谭咏麟|譚詠麟
+Joey Yung|容祖儿|容祖兒
+Sammi Cheng|郑秀文|鄭秀文
+Miriam Yeung|杨千嬅|楊千嬅
+Hins Cheung|张敬轩|張敬軒
+Khalil Fong|方大同
+David Tao|陶喆
+Leehom Wang|王力宏
+A-Mei|张惠妹|張惠妹|aMEI
+Hebe Tien|田馥甄
+Fish Leong|梁静茹|梁靜茹
+Rene Liu|刘若英|劉若英
+Rainie Yang|杨丞琳|楊丞琳
+S.H.E
+Mayday (Taiwanese band)|五月天
+Sodagreen|苏打绿|蘇打綠
+Wu Bai|伍佰
+Beyond (band)|Beyond
+Lo Ta-yu|罗大佑|羅大佑
+Jonathan Lee (musician)|李宗盛
+Emil Chau|周华健|周華健
+Chyi Chin|齐秦|齊秦
+A-Lin|黄丽玲|黃麗玲
+Yoga Lin|林宥嘉
+Jam Hsiao|萧敬腾|蕭敬騰
+Crowd Lu|卢广仲|盧廣仲
+Cheer Chen|陈绮贞|陳綺貞
+Deserts Chang|张悬|張懸|焦安溥|安溥
+Faith Yang|杨乃文|楊乃文
+Cyndi Wang|王心凌
+Angela Chang|张韶涵|張韶涵
+Elva Hsiao|萧亚轩|蕭亞軒
+Valen Hsu|许茹芸|許茹芸
+Eric Chou|周兴哲|周興哲
+WeiBird|韦礼安|韋禮安
+LaLa Hsu|徐佳莹|徐佳瑩
+Lala Hsu|徐佳莹|徐佳瑩
+Hua Chenyu|华晨宇|華晨宇
+Joker Xue|薛之谦|薛之謙
+Li Ronghao|李荣浩|李榮浩
+Zhou Shen|周深
+Mao Buyi|毛不易
+Zhang Jie (singer)|张杰|張傑|Jason Zhang
+Jane Zhang|张靓颖|張靚穎
+Na Ying|那英
+Han Hong|韩红|韓紅
+Sun Nan|孙楠|孫楠
+Li Yuchun|李宇春|Chris Lee
+Zhou Bichang|周笔畅|周筆暢
+Zhang Bichen|张碧晨|張碧晨
+Wang Feng (singer)|汪峰
+Xu Wei (musician)|许巍|許巍
+Pu Shu (singer)|朴树|朴樹
+Cui Jian|崔健
+Dou Wei|窦唯|竇唯
+Hins Cheung|张敬轩|張敬軒
+Silence Wang|汪苏泷|汪蘇瀧
+Vae (singer)|许嵩|許嵩
+Bibi Zhou|周笔畅|周筆暢
+Liu Huan|刘欢|劉歡
+Penguin Prison
+Omnipotent Youth Society|万能青年旅店|萬能青年旅店
+New Pants|新裤子|新褲子
+Carsick Cars|晕车的车|暈車的車
+No Party for Cao Dong|草东没有派对|草東沒有派對
+Sunset Rollercoaster|落日飞车|落日飛車
+Deca Joins|deca joins
+The Chairs (band)|椅子乐团|椅子樂團
+Higher Brothers|海尔兄弟|海爾兄弟
+Lexie Liu|刘柏辛|劉柏辛
+Phoenix Legend|凤凰传奇|鳳凰傳奇
+Joe Hisaishi|久石让|久石讓|久石譲
+Ryuichi Sakamoto|坂本龙一|坂本龍一
+Yoshihisa Hirano|平野义久|平野義久
+Yoko Kanno|菅野洋子|菅野よう子
+Yuki Kajiura|梶浦由记|梶浦由記
+Hiroyuki Sawano|泽野弘之|澤野弘之|澤野 弘之
+Shiro Sagisu|鹭巢诗郎|鷺巣詩郎|Shirō Sagisu
+Nobuo Uematsu|植松伸夫
+Yasunori Mitsuda|光田康典
+Yoko Shimomura|下村阳子|下村陽子
+Koji Kondo|近藤浩治
+Kenji Kawai|川井宪次|川井憲次
+Kenshi Yonezu|米津玄师|米津玄師
+Yoasobi|YOASOBI
+Yorushika|ヨルシカ
+Hikaru Utada|宇多田光|宇多田ヒカル
+Ayumi Hamasaki|滨崎步|濱崎步|浜崎あゆみ
+Namie Amuro|安室奈美惠|安室奈美恵
+Aimer
+LiSA (Japanese musician)|LiSA
+Ado (singer)|Ado
+Aimyon|爱缪|愛繆|あいみょん
+Sheena Ringo|椎名林檎
+Mariya Takeuchi|竹内玛莉亚|竹内まりや
+Tatsuro Yamashita|山下达郎|山下達郎
+Anri|杏里
+Fujii Kaze|藤井风|藤井風
+Vaundy
+Eve (Japanese singer)|Eve
+Official Hige Dandism|Official髭男dism
+King Gnu
+Radwimps
+One Ok Rock
+Bump of Chicken
+Asian Kung-Fu Generation
+Babymetal
+Boris (band)|Boris
+Yellow Magic Orchestra
+Perfume (Japanese band)|Perfume
+Nujabes
+Fishmans
+BTS|방탄소년단
+Blackpink|블랙핑크
+Twice|트와이스
+Twice (group)|TWICE
+Red Velvet (group)|Red Velvet|레드벨벳
+NewJeans|뉴진스
+Aespa|에스파
+Ive (group)|IVE|아이브
+Le Sserafim|르세라핌
+Seventeen (South Korean band)|SEVENTEEN|세븐틴
+Stray Kids|스트레이 키즈
+Enhypen|엔하이픈
+Tomorrow X Together|TXT|투모로우바이투게더
+Exo|EXO|엑소
+BigBang (South Korean band)|BIGBANG|빅뱅
+Girls' Generation|少女时代|少女時代|소녀시대
+2NE1
+Shinee|샤이니
+G-Dragon|权志龙|權志龍
+IU (singer)|IU|아이유|李知恩
+Taeyeon|太妍|태연
+BoA|보아
+Psy|PSY|싸이
+Akmu|AKMU|악뮤
+Day6|DAY6|데이식스
+Jung Kook|정국
+Jungkook|Jung Kook|정국
+Jennie (singer)|JENNIE|제니
+Rosé (singer)|ROSÉ|로제
+Jisoo|지수
+Lisa (rapper)|LISA
+Taylor Swift
+Beyoncé
+Lady Gaga
+Rihanna
+Adele
+Ariana Grande
+Billie Eilish
+Lana Del Rey
+Dua Lipa
+Olivia Rodrigo
+Sabrina Carpenter
+Chappell Roan
+Sia
+Katy Perry
+Britney Spears
+Madonna
+Whitney Houston
+Mariah Carey
+Janet Jackson
+Michael Jackson
+Prince (musician)|Prince
+Bruno Mars
+The Weeknd
+Justin Bieber
+Justin Timberlake
+Harry Styles
+Ed Sheeran
+Elton John
+David Bowie
+George Michael
+Sam Smith
+Alicia Keys
+Norah Jones
+Amy Winehouse
+Sade (band)|Sade
+SZA
+Frank Ocean
+Stevie Wonder
+Marvin Gaye
+Aretha Franklin
+Lauryn Hill
+Erykah Badu
+Eminem
+Kendrick Lamar
+Drake (musician)|Drake
+Kanye West|Ye
+Jay-Z
+Nas
+Tupac Shakur|2Pac
+The Notorious B.I.G.
+Snoop Dogg
+Travis Scott
+Tyler, the Creator
+Nicki Minaj
+Missy Elliott
+Outkast
+Post Malone
+Bad Bunny
+Shakira
+Rosalía
+J Balvin
+Karol G
+Daddy Yankee
+Luis Fonsi
+A.R. Rahman|A. R. Rahman
+Arijit Singh
+Burna Boy
+Wizkid
+Bob Marley
+Fela Kuti
+ABBA
+Queen (band)|Queen
+The Beatles
+The Rolling Stones
+Pink Floyd
+Led Zeppelin
+AC/DC
+Black Sabbath
+Metallica
+Iron Maiden
+Nirvana (band)|Nirvana
+Pearl Jam
+Radiohead
+Coldplay
+U2
+Oasis (band)|Oasis
+Blur (band)|Blur
+Muse (band)|Muse
+Linkin Park
+Green Day
+Red Hot Chili Peppers
+Guns N' Roses
+Foo Fighters
+The Killers
+Arctic Monkeys
+The Strokes
+Tame Impala
+The Cure
+Joy Division
+The Smiths
+Fleetwood Mac
+Eagles (band)|Eagles
+Bon Iver
+Sufjan Stevens
+Phoebe Bridgers
+Mitski
+Clairo
+Lorde
+Björk
+Beach House
+Cocteau Twins
+Slowdive
+Sigur Rós
+Explosions in the Sky
+Godspeed You! Black Emperor
+Mogwai
+Daft Punk
+Avicii
+Calvin Harris
+David Guetta
+Martin Garrix
+Skrillex
+Marshmello
+Kygo
+deadmau5
+Aphex Twin
+Boards of Canada
+Brian Eno
+Moby
+The Chemical Brothers
+Massive Attack
+Portishead (band)|Portishead
+The Prodigy
+Odesza
+Four Tet
+Fred Again|Fred again..
+Bob Dylan
+Joni Mitchell
+Leonard Cohen
+Simon & Garfunkel
+Johnny Cash
+Dolly Parton
+Willie Nelson
+John Denver
+Kacey Musgraves
+Luke Combs
+Louis Armstrong
+Miles Davis
+John Coltrane
+Bill Evans
+Duke Ellington
+Ella Fitzgerald
+Nina Simone
+Billie Holiday
+Herbie Hancock
+Chick Corea
+Pat Metheny
+Stan Getz
+Laufey (singer)|Laufey
+Hans Zimmer
+John Williams
+Ennio Morricone
+Howard Shore
+Ramin Djawadi
+Ludwig Göransson
+Ludovico Einaudi
+Max Richter
+Ólafur Arnalds
+Nils Frahm
+Yiruma
+Tan Dun|谭盾|譚盾
+Yo-Yo Ma|马友友|馬友友
+Lang Lang|郎朗
+Ludwig van Beethoven
+Wolfgang Amadeus Mozart
+Frédéric Chopin
+Johann Sebastian Bach
+Claude Debussy
+Pyotr Ilyich Tchaikovsky
+Sergei Rachmaninoff
+Erik Satie
